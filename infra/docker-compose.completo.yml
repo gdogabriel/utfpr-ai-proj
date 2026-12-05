@@ -9,7 +9,7 @@
 # ┌ PREENCHER 1 ┐ O nome do projeto, declarado — sem isto o Compose deduz o
 # nome da pasta. O do arquivo do perfil leve precisa ser DIFERENTE deste
 # (o enunciado diz por que; você vai ver o sintoma em breve se não for):
-name: ???
+name: ams-completo
 
 services:
   banco:
@@ -21,20 +21,27 @@ services:
       POSTGRES_DB: projeto
     # ┌ PREENCHER 2 ┐ O volume nomeado, montado em /var/lib/postgresql/data —
     # é ele que guarda o dado fora do ciclo de vida do container:
-    volumes: ???
+    volumes:
+      - dados_banco:/var/lib/postgresql/data
     # ┌ PREENCHER 3 ┐ A verificação de saúde: um comando que responde rápido
     # (o banco tem um próprio, o pg_isready), com intervalo e número de
     # tentativas:
-    healthcheck: ???
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d projeto"]
+      interval: 5s
+      timeout: 3s
+      retries: 12  # 12 tentativas x 5s de intervalo = ~60s antes de marcar unhealthy
     restart: unless-stopped
 
   app:
     # A sua imagem de ontem, construída a partir da raiz do projeto —
     # este arquivo mora em infra/, então o contexto é a pasta de cima.
+    # Sem `dockerfile:` explícito, o Compose lê o `Dockerfile` na raiz do contexto
+    # (manter o Dockerfile separado facilita reuso entre perfis, CI/CD e deploy).
     build:
       context: ..
     # A demonstração do enunciado, seção 0. Troque SEU_PACOTE pelo nome do seu.
-    command: ["python", "-m", "SEU_PACOTE.demo_banco"]
+    command: ["python", "-m", "ams.demo_banco"]
     environment:
       # A linha que dá nome ao laboratório: `banco` é o NOME DO SERVIÇO, e é
       # por este nome — não por localhost, não por porta publicada — que a
@@ -44,5 +51,8 @@ services:
       banco:
         # ┌ PREENCHER 4 ┐ A condição que espera a SAÚDE do banco, e não apenas
         # que o processo dele tenha começado:
-        condition: ???
+        condition: service_healthy
     restart: "no"
+
+volumes:
+  dados_banco:
