@@ -1,0 +1,15 @@
+# AMS — Assistente de Manutenção Segura (dependências de execução do app)
+# Versões fixadas conforme o ambiente .venv validado nos testes.
+
+# Validação de dados e configuração
+pydantic==2.13.4
+python-dotenv==1.2.3
+
+# Dados e vetores
+numpy==2.5.2
+pandas==3.0.5
+
+# Cliente HTTP e API
+httpx==0.28.1
+fastapi==0.141.1
+uvicorn==0.52.4

@@ -4,9 +4,14 @@
 def main() -> None:
     from ams.baseline import EstadoDaFrota, decidir
 
-    leitura = {"data": "2026-03-02", "tipo_maquina": "PRENSA", "idade_meses": 48,
-               "temperatura_c": 81.5, "vibracao_mm_s": 4.1,
-               "horas_desde_manutencao": 96.0, "falhou_depois": 0}
+    leitura = {
+        "Type": "M",
+        "Air temperature [K]": 298.1,
+        "Process temperature [K]": 308.6,
+        "Rotational speed [rpm]": 1551.0,
+        "Torque [Nm]": 42.8,
+        "Tool wear [min]": 108.0,
+    }
     print(f"resultado: decisão da linha de base = {decidir(leitura, EstadoDaFrota())}")
 
 
