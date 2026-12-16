@@ -17,7 +17,7 @@
 -- EXISTS não conserta — o remédio é DROP TABLE e criar de novo.
 
 -- ┌ PREENCHER 1 ┐ A extensão de vetores (o nome dela tem 6 letras):
-??? IF NOT EXISTS vector;
+CREATE EXTENSION IF NOT EXISTS vector;
 
 -- ┌ PREENCHER 2 ┐ A tabela `documentos` do slide 36, campo por campo:
 -- id (bigserial, chave primária), caminho (text, NOT NULL — a chave no
@@ -25,5 +25,9 @@
 -- now()), vetor (vector de 384 dimensões — a dimensão que os vetores do
 -- pacote trazem; errar aqui o banco recusa a inserção com mensagem clara).
 CREATE TABLE IF NOT EXISTS documentos (
-    ???
+    id        bigserial PRIMARY KEY,
+    caminho   text NOT NULL,
+    trecho    text NOT NULL,
+    criado_em timestamptz DEFAULT now(),
+    vetor     vector(384)
 );
