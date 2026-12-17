@@ -32,10 +32,13 @@ COPY --from=construcao /instalado /usr/local
 
 # ┌ PREENCHER 4 ┐ Copiar o seu código (uma linha):
 COPY src/ ./src/
+COPY scripts/ ./scripts/
 
 # ┌ PREENCHER 5 ┐ Dizer ao Python onde o seu código está (o WORKDIR é /app,
 # o código está em /app/src — uma linha ENV):
-ENV PYTHONPATH=/app/src
+ENV PYTHONPATH=/app/src \
+    PYTHONUNBUFFERED=1
+EXPOSE 8000
 
 # ┌ PREENCHER 6 ┐ O comando que executa a demonstração do módulo — a que
 # imprime a linha começando com "resultado:" (veja o enunciado, seção 0):

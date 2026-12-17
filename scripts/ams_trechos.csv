@@ -1,0 +1,51 @@
+id,caminho,trecho,criado_em
+1,ams/os-001.txt,"Prensa hidraulica tipo M com desgaste de ferramenta em 212 min (TWF). Solicitar parada controlada com bloqueio LOTO e troca do inserto conforme NR-12.",2025-10-02
+2,ams/os-002.txt,"Torno CNC tipo L apresentando diferenca termica de 7.9 K e rotacao de 1310 rpm (HDF). Verificar sistema de refrigeracao do cabecote.",2025-10-08
+3,ams/os-003.txt,"A ferramenta da prensa esta cega e quase quebrando depois de mais de tres horas de uso continuo; operador pede parada preventiva.",2025-10-14
+4,ams/os-004.txt,"Desgaste critico de ferramenta acima de 200 min detectado por telemetria (modo TWF); recomenda-se intervencao humana com bloqueio LOTO antes de fratura.",2025-10-20
+5,ams/os-005.txt,"Painel eletrico do motor principal com cheiro de isolacao aquecida. Inspecao obrigatoria por eletricista habilitado sob NR-10 com desenergizacao.",2025-10-27
+6,ams/os-006.txt,"Fresadora tipo H operando com torque de 68.4 Nm e desgaste de 198 min; produto torque x desgaste acima de 13000 min*Nm (risco OSF).",2025-11-03
+7,ams/os-007.txt,"Manutencao preventiva programada na ponte rolante a 6 metros de altura. Exige permissao de trabalho e linha de vida conforme NR-35.",2025-11-10
+8,ams/os-008.txt,"Queda brusca de potencia para 3120 W no eixo principal durante usinagem pesada (PWF). Conferir inversor de frequencia e alimentacao trifasica.",2025-11-16
+9,ams/os-009.txt,"Operacao normal na linha de montagem tipo M: temperatura do ar 298.4 K, processo 308.9 K, rotacao 1540 rpm, torque 39.2 Nm e desgaste 64 min.",2025-11-22
+10,ams/os-010.txt,"Sensor de vibracao na bomba de fluido refrigerante fora da faixa nominal. Verificar acoplamento elastico e alinhamento do eixo.",2025-11-29
+11,ams/os-011.txt,"Maquina tipo L atingiu 206 min de desgaste na fresa de topo (TWF). Técnico deve acionar bloqueio fisico NR-12 antes de abrir a protecao.",2025-12-05
+12,ams/os-012.txt,"Sobrecarga mecanica (OSF) no torno tipo M: torque em 64.0 Nm com 195 min de desgaste acumulado na ferramenta de corte.",2025-12-12
+13,ams/os-013.txt,"Diferenca entre temperatura do processo e do ar caiu para 8.1 K com rotacao em 1340 rpm (HDF). Limpar trocador de calor.",2025-12-19
+14,ams/os-014.txt,"Pico de potencia em 9450 W registrado na partida da prensa tipo H (PWF). Avaliar rele termico e protecao eletrica NR-10.",2025-12-26
+15,ams/os-015.txt,"Troca programada de filtro de oleo hidraulico e verificacao de mangueiras de alta pressao na celula 4.",2026-01-04
+16,ams/os-016.txt,"Prensa tipo L com 218 min de desgaste acumulado e historico de duas falhas recentes na mesma familia. Recomendar bloqueio preventivo LOTO.",2026-01-11
+17,ams/os-017.txt,"Motor auxiliar do exaustor com aquecimento anormal no quadro de comando. Necessaria termografia e procedimento NR-10.",2026-01-18
+18,ams/os-018.txt,"Torno tipo M operando estavel: rotacao 1620 rpm, torque 34.5 Nm, desgaste 42 min, sem indicio de falha.",2026-01-25
+19,ams/os-019.txt,"Alarme de dissipacao de calor (HDF) na fresadora tipo L: temperatura do ar 302.5 K, processo 310.7 K e rotacao 1325 rpm.",2026-02-02
+20,ams/os-020.txt,"Substituicao de sensores indutivos na grade de seguranca da prensa conforme requisitos da NR-12.",2026-02-09
+21,ams/os-021.txt,"Desgaste da pastilha de metal duro chegou a 204 min no centro de usinagem (TWF). Agendar troca imediata com tecnico humano.",2026-02-16
+22,ams/os-022.txt,"Torque elevado de 61.5 Nm aliado a 192 min de desgaste em maquina tipo L (OSF acima de 11000 min*Nm). Reduzir avanco e inspecionar.",2026-02-23
+23,ams/os-023.txt,"Inspecao de telhado e dutos de exaustao sobre a linha de prensas; trabalho em altura obrigatorio com cinto paraquedista NR-35.",2026-03-02
+24,ams/os-024.txt,"Falha de potencia (PWF) com leitura de 3280 W durante corte em aco liga. Verificar tensao de fase e disjuntor motor.",2026-03-09
+25,ams/os-025.txt,"Lubrificacao automatica das guias lineares reabastecida; pressao da bomba dentro da especificacao.",2026-03-16
+26,ams/os-026.txt,"Maquina tipo M com desgaste em 194 min na zona de fronteira e duas falhas da familia M nos ultimos cinco ciclos; risco medio com bloqueio.",2026-03-23
+27,ams/os-027.txt,"Cortina de luz da prensa hidraulica com alinhamento intermitente. Bloquear equipamento pela NR-12 ate recalibracao.",2026-03-30
+28,ams/os-028.txt,"Temperatura do ar ambiente subiu para 303.1 K reduzindo a diferenca termica para 8.3 K em 1350 rpm (HDF).",2026-04-06
+29,ams/os-029.txt,"Troca preventiva de correias trapezoidais e verificacao de polias no compressor de ar comprimido.",2026-04-13
+30,ams/os-030.txt,"Operador relata ruidos agudos durante o corte e acabamento aspero na peca; ferramenta ja passou de 208 min de uso (TWF).",2026-04-20
+31,ams/os-031.txt,"Aterramento do painel de comando da celula 2 com resistencia acima do limite. Adequacao eletrica conforme NR-10.",2026-04-27
+32,ams/os-032.txt,"Sobrecorrente no servoacionamento gerou potencia de 9320 W no eixo Z (PWF). Verificar freio regenerativo.",2026-05-04
+33,ams/os-033.txt,"Leitura nominal na fresadora tipo H: temperatura do ar 299.0 K, processo 309.8 K, rotacao 1490 rpm, torque 41.0 Nm, desgaste 88 min.",2026-05-11
+34,ams/os-034.txt,"Vazamento leve no selo mecanico da bomba de oleo de corte; limpeza da bandeja e programacao de reparo.",2026-05-18
+35,ams/os-035.txt,"Maquina tipo M com produto desgaste x torque em 12480 min*Nm (OSF). Recomendar parada segura para evitar quebra do fuso.",2026-05-25
+36,ams/os-036.txt,"Calibracao semestral dos termopares de temperatura do processo e do ar ambiente na linha principal.",2026-06-01
+37,ams/os-037.txt,"Falha aleatoria sem desvio claro nos sensores (RNF); registrar ocorrencia para auditoria e monitorar proximos ciclos.",2026-06-08
+38,ams/os-038.txt,"Ferramenta de usinagem com 221 min de desgaste continuo (TWF). Bloqueio LOTO recomendado para troca segura do conjunto.",2026-06-15
+39,ams/os-039.txt,"Revisao de guarda-corpo e plataforma elevada de acesso ao reservatorio hidraulico conforme NR-35.",2026-06-22
+40,ams/os-040.txt,"Rotacao caiu para 1295 rpm com diferenca termica de 8.0 K no torno tipo L (HDF). Acionar inspecao do ventilador do motor.",2026-06-29
+41,ams/os-041.txt,"Chave geral seccionadora com folga mecanica no cadeado de bloqueio LOTO; substituir dispositivo conforme NR-10 e NR-12.",2026-07-06
+42,ams/os-042.txt,"Potencia instantanea em 3410 W abaixo do limite minimo de 3500 W (PWF). Inspecionar cabos de potencia e contator principal.",2026-07-13
+43,ams/os-043.txt,"Limpeza geral do tanque de cavacos e verificacao de nivel do fluido refrigerante na celula 1.",2026-07-20
+44,ams/os-044.txt,"Sobrecarga por torque de 66.2 Nm com desgaste de 196 min na prensa tipo M (OSF). Intervencao humana obrigatoria antes da proxima peca.",2026-07-27
+45,ams/os-045.txt,"Teste funcional do botao de emergencia tipo cogumelo nas tres estacoes da linha de prensas (NR-12).",2026-08-03
+46,ams/os-046.txt,"Desgaste de ferramenta em 191 min na zona de fronteira com duas falhas recentes na familia L; orientar inspecao preventiva.",2026-08-10
+47,ams/os-047.txt,"Inspecao visual de mangueiras pneumaticas e reguladores de pressao da linha de automacao.",2026-08-15
+48,ams/os-048.txt,"Superaquecimento no mancal traseiro com diferenca termica de 8.2 K e 1360 rpm (HDF). Lubrificar e checar rolamento.",2026-08-20
+49,ams/os-049.txt,"Leitura estavel no torno tipo H: rotacao 1580 rpm, torque 37.4 Nm, desgaste 51 min, operacao sem risco.",2026-08-23
+50,ams/os-050.txt,"Pastilha de corte apresentando lascamento aos 215 min de operacao (TWF). Solicitar bloqueio LOTO e substituicao imediata.",2026-08-25

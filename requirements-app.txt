@@ -9,6 +9,7 @@ python-dotenv==1.2.3
 numpy==2.5.2
 pandas==3.0.5
 psycopg[binary]
+boto3==1.36.6
 
 # Cliente HTTP e API
 httpx==0.28.1

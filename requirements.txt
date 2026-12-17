@@ -29,8 +29,9 @@ httpx2==2.13.1
 fastapi==0.141.1
 uvicorn==0.52.4
 
-# Banco de dados PostgreSQL / pgvector (D4)
+# Banco de dados PostgreSQL / pgvector e armazenamento S3 (D4)
 psycopg[binary]
+boto3==1.36.6
 
 # Configuração via .env
 python-dotenv==1.2.3
